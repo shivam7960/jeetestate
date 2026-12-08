@@ -9,9 +9,9 @@ import { PropertyVisual } from "@/components/common/PropertyVisual";
 /** Video-ready hero.
  *  Videos live in /public/videos: hero-drone.mp4 (1080p) and hero-drone-mobile.mp4 (720p).
  *  Layers (bottom to top): illustrated fallback, poster image, video, dark overlay. */
-const VIDEO_SRC = "/videos/hero-drone.mp4"; // 1080p, desktop
-const VIDEO_SRC_MOBILE = "/videos/hero-drone-mobile.mp4"; // 720p, phones
-const POSTER_SRC = "/images/hero-poster.jpg";
+const VIDEO_SRC = "/videos/hero-banner.mp4";
+const VIDEO_SRC_MOBILE = "/videos/hero-banner-mobile.mp4";
+const POSTER_SRC = "/images/hero-banner-poster.jpg";
 
 export default function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -73,7 +73,7 @@ export default function Hero() {
       <div className="absolute inset-0 -z-[5] bg-gradient-to-r from-ink/70 to-transparent" aria-hidden="true" />
 
       <div className="container-width pb-28 pt-24 sm:pb-36">
-        <h1 className="font-display hero-rise max-w-4xl text-5xl leading-[1.04] sm:text-7xl lg:text-8xl">
+        <h1 className="font-display hero-rise max-w-4xl text-4xl leading-[1.04] sm:text-6xl lg:text-7xl">
           Discover Spaces.
           <br />
           Experience Luxury.

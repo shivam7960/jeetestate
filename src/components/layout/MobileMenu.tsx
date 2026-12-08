@@ -10,13 +10,14 @@ import { CATEGORIES, NAV_ITEMS } from "@/data/site";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn, FaYoutube } from "react-icons/fa";
 
+/** Only the social pages that have a real address in the environment variables are shown (no dead "#" links). */
 const SOCIALS = [
-  { label: "Facebook", href: "#", Icon: FaFacebookF },
-  { label: "Twitter", href: "#", Icon: FaTwitter },
-  { label: "Instagram", href: "#", Icon: FaInstagram },
-  { label: "LinkedIn", href: "#", Icon: FaLinkedinIn },
-  { label: "YouTube", href: "#", Icon: FaYoutube },
-];
+  { label: "Facebook", href: process.env.NEXT_PUBLIC_FACEBOOK_URL, Icon: FaFacebookF },
+  { label: "Twitter", href: process.env.NEXT_PUBLIC_TWITTER_URL, Icon: FaTwitter },
+  { label: "Instagram", href: process.env.NEXT_PUBLIC_INSTAGRAM_URL, Icon: FaInstagram },
+  { label: "LinkedIn", href: process.env.NEXT_PUBLIC_LINKEDIN_URL, Icon: FaLinkedinIn },
+  { label: "YouTube", href: process.env.NEXT_PUBLIC_YOUTUBE_URL, Icon: FaYoutube },
+].flatMap((s) => (s.href ? [{ label: s.label, href: s.href, Icon: s.Icon }] : []));
 
 
 export default function MobileMenu() {
@@ -142,6 +143,7 @@ export default function MobileMenu() {
         </ul>
 
         {/* Social icons */}
+        {SOCIALS.length > 0 && (
         <div className="mt-auto flex items-center gap-3 px-9 py-10">
           {SOCIALS.map(({ label, href, Icon }) => (
             <a
@@ -156,6 +158,7 @@ export default function MobileMenu() {
             </a>
           ))}
         </div>
+        )}
       </nav>
     </div>
   );

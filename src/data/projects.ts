@@ -81,7 +81,7 @@ const make = (
   { label: "Sector / location", value: sector },
   ...specs,
   { label: "RERA and possession", value: "To be verified" },
-].filter((s) => !s.value.toLowerCase().startsWith("to be")),
+].filter((s) => !/to be (verified|confirmed)/i.test(s.value)),
   gallery: gallery(slug, name),
   ...(featured ? { featured: true } : {}),
 });

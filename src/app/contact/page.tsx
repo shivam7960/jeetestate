@@ -24,7 +24,7 @@ export default function ContactPage() {
               <li><a href={whatsappHref("Hello, I would like to know more about your properties.")} target="_blank" rel="noopener noreferrer" className="btn btn-outline-dark w-full justify-start sm:w-auto"><MessageCircle size={18} aria-hidden="true" />WhatsApp us</a></li>
               <li><a href={mailtoHref("Enquiry", "")} className="btn btn-outline-dark w-full justify-start sm:w-auto"><Mail size={18} aria-hidden="true" />{SITE.email}</a></li>
             </ul>
-            <p className="mt-8 text-sm text-slate">Office: {SITE.market}. Full address to be added.</p>
+            <p className="mt-8 text-sm text-slate">Office: {process.env.NEXT_PUBLIC_ADDRESS ?? SITE.market}</p>
             {SITE.contactIsPlaceholder && (
               <p className="mt-4 border-l-2 border-gold pl-4 text-sm text-slate">
                 The phone, WhatsApp and email shown are placeholders until real details are set in the environment variables.

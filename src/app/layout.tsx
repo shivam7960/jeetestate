@@ -24,6 +24,19 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { themeColor: "#0f1b2a" };
 
+/** Tells Google who the business is. Phone and email are left out until real ones are set. */
+function businessJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    name: SITE.name,
+    url: SITE.url,
+    areaServed: SITE.market,
+    ...(SITE.contactIsPlaceholder ? {} : { telephone: SITE.phoneTel, email: SITE.email }),
+    ...(process.env.NEXT_PUBLIC_ADDRESS ? { address: process.env.NEXT_PUBLIC_ADDRESS } : {}),
+  };
+}
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
@@ -31,6 +44,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:bg-gold focus:px-4 focus:py-2 focus:text-ink">
           Skip to content
         </a>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(businessJsonLd()).replace(/</g, "\\u003c") }} />
         <Navbar />
         <main id="main" className="flex-1">{children}</main>
         <Footer />

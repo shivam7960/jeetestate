@@ -26,7 +26,6 @@ export default function AboutPage() {
           <SectionHeading title="Who we are" />
           <div className="space-y-4 leading-relaxed text-charcoal">
             <p>We help people choose properties across residential, commercial and pre-rented categories, and we organise our work around builders so you can see everything a builder offers before you decide.</p>
-            <p className="text-slate">Placeholder: add your founding story, years in business, team and registrations here. This site does not state any of these until you provide verified details.</p>
           </div>
         </div>
       </section>

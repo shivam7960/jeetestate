@@ -61,9 +61,6 @@ export default function Home() {
             <p className="mt-6 max-w-xl leading-relaxed text-charcoal">
               JEET ESTATE CONSULTANT helps buyers and investors in Gurgaon, Delhi NCR compare builders, shortlist projects and understand the paperwork before they pay anything.
             </p>
-            <p className="mt-4 max-w-xl leading-relaxed text-slate">
-              Replace this paragraph with your verified company story, years in business and team details.
-            </p>
             <Link href="/about" className="btn btn-ink mt-8">About us</Link>
           </div>
         </div>
