@@ -85,7 +85,7 @@ export const builders: Builder[] = [
     description:
       "Gurgaon-based developer known for resort-themed residential projects, primarily around Sohna Road.",
     overview:
-      "Central Park is a Gurgaon-based developer known for resort-style residential communities. Its projects include Central Park Resorts, Belanova, Flower Valley, The Orchard and Delphine. Founding year and promoter details are to be added after verification from the official website, centralpark.in.",
+      "Central Park is a Gurgaon-based developer known for resort-style residential communities. Its projects include Central Park Resorts, Belanova, Flower Valley, The Orchard and Delphine. Official website: centralpark.in.",
     location: "Gurgaon, Haryana",
   },
   {
@@ -109,7 +109,7 @@ export const builders: Builder[] = [
     description:
       "A Gurugram-based developer known for premium residential projects, mostly along Dwarka Expressway and Sohna Road.",
     overview:
-      "Experion Developers is a Gurugram-based real estate developer focused on luxury and premium residences. Its Gurgaon projects include Windchants, The Heartsong, One42 and The Trillion. Establishment year and leadership details are to be added after verification from the official website, experion.co.",
+      "Experion Developers is a Gurugram-based real estate developer focused on luxury and premium residences. Its Gurgaon projects include Windchants, The Heartsong, One42 and The Trillion. Official website: experion.co.",
     location: "Gurgaon, Haryana",
   },
   {
@@ -121,7 +121,7 @@ export const builders: Builder[] = [
     description:
       "ATS is best known for its Noida communities and has delivered and launched residential projects in Gurgaon as well.",
     overview:
-      "ATS Infrastructure Limited is a Noida-based developer known for ATS Greens and other NCR communities. Its Gurgaon projects include ATS Triumph, ATS Tourmaline, ATS Kocoon, ATS Marigold and ATS Grandstand. Establishment year and promoter details are to be added after verification from the official website, atsgreens.com.",
+      "ATS Infrastructure Limited is a Noida-based developer known for ATS Greens and other NCR communities. Its Gurgaon projects include ATS Triumph, ATS Tourmaline, ATS Kocoon, ATS Marigold and ATS Grandstand. Official website: atsgreens.com.",
     location: "Noida (Gurgaon portfolio)",
   },
   {
@@ -133,7 +133,7 @@ export const builders: Builder[] = [
     description:
       "A Gurugram-based developer with large residential and commercial projects, including the Trump Residences Gurgaon.",
     overview:
-      "Smartworld Developers is a Gurugram-based real estate developer with residential and commercial projects mainly along Dwarka Expressway. Its projects include Smartworld Orchard, Smartworld Edition, Smartworld Gems, Smartworld Sky Arc, Smartworld One DXP and Trump Residences Gurgaon. Establishment year and promoter details are to be added after verification from the official website, smartworlddevelopers.com.",
+      "Smartworld Developers is a Gurugram-based real estate developer with residential and commercial projects mainly along Dwarka Expressway. Its projects include Smartworld Orchard, Smartworld Edition, Smartworld Gems, Smartworld Sky Arc, Smartworld One DXP and Trump Residences Gurgaon. Official website: smartworlddevelopers.com.",
     location: "Gurgaon, Haryana",
   },
 ];

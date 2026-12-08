@@ -14,7 +14,12 @@ export async function generateMetadata(props: PageProps<"/locations/[slug]">): P
   const { slug } = await props.params;
   const l = getLocation(slug);
   if (!l) return {};
-  return { title: `Properties in ${l.name}, Gurgaon`, description: l.description, alternates: { canonical: `/locations/${slug}` } };
+  return {
+    title: `Properties in ${l.name}, Gurgaon`,
+    description: l.description,
+    alternates: { canonical: `/locations/${slug}` },
+    ...(l.cover?.src ? { openGraph: { images: [{ url: l.cover.src }] } } : {}),
+  };
 }
 
 export default async function LocationPage(props: PageProps<"/locations/[slug]">) {
@@ -27,6 +32,7 @@ export default async function LocationPage(props: PageProps<"/locations/[slug]">
     <>
       <PageHeader
         seed={`loc-${slug}`}
+        image={location.cover}
         title={location.name}
         intro={location.description}
         crumbs={[{ label: "Home", href: "/" }, { label: "Locations", href: "/locations" }, { label: location.name }]}
