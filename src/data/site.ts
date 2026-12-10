@@ -57,6 +57,7 @@ export const NAV_ITEMS = [
   { name: "Builders", href: "/builders" },
   { name: "Locations", href: "/locations" },
   { name: "About Us", href: "/about" },
+  { name: "Awards", href: "/awards" },
   { name: "Insights", href: "/insights" },
   { name: "Contact Us", href: "/contact" },
 ] as const;

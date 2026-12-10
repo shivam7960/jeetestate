@@ -51,7 +51,7 @@ export default function Navbar() {
   />
 </Link>
 
-        <nav aria-label="Primary" className="hidden items-center gap-6 lg:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-4 xl:gap-6 lg:flex">
           {NAV_ITEMS.filter((i) => i.name !== "Contact Us").map((item) =>
             "children" in item ? (
               <div

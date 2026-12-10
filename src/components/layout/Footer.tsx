@@ -39,6 +39,7 @@ export default function Footer() {
           <h2 className="font-display text-lg text-white">Company</h2>
           <ul className="mt-4 space-y-3 text-sm">
             <li><Link href="/about" className="hover:text-gold">About Us</Link></li>
+            <li><Link href="/awards" className="hover:text-gold">Awards &amp; Recognition</Link></li>
             <li><Link href="/services" className="hover:text-gold">Services</Link></li>
             <li><Link href="/insights" className="hover:text-gold">Insights</Link></li>
             <li><Link href="/contact" className="hover:text-gold">Contact Us</Link></li>

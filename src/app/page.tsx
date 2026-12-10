@@ -5,6 +5,7 @@ import PropertySearch from "@/components/home/PropertySearch";
 import FeaturedProjects from "@/components/home/FeaturedProjects";
 import FeaturedBuilders from "@/components/home/FeaturedBuilders";
 import PopularLocations from "@/components/home/PopularLocations";
+import FeaturedAwards from "@/components/home/FeaturedAwards";
 import Testimonials from "@/components/home/Testimonials";
 import LatestInsights from "@/components/home/LatestInsights";
 import SectionHeading from "@/components/common/SectionHeading";
@@ -98,6 +99,7 @@ export default function Home() {
         </div>
       </section>
 
+      <FeaturedAwards />
       <Testimonials />
       <LatestInsights />
 
